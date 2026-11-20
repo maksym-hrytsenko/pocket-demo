@@ -10,11 +10,21 @@
 | `vulyk-module.json` | Ідентифікатор, Swift-модуль, точка входу, системні дозволи — читає хаб під час збірки |
 | `Sources/DemoApp/DemoAppModule.swift` | Точка входу: назва, іконка, налаштування, перший екран |
 | `Sources/DemoApp/Resources/*.lproj` | Тексти інтерфейсу uk / ru / en |
-| `Tests/DemoAppTests` | Тести логіки (`swift test`) |
+| `Tests/DemoAppTests` | Тести (`make test`, iOS Simulator) |
 
 ## Розробка
 
 1. Тримай [`vulyk-kit`](https://github.com/maksym-hrytsenko/vulyk-kit) поруч: `../vulyk-kit` (пакет посилається на нього відносним шляхом).
-2. Логіку перевіряй `swift test`, екрани — через `#Preview` у Xcode (`open Package.swift`).
+2. Тести: `make test` (iOS Simulator; назву симулятора можна змінити: `make test SIM="iPhone 16"`), екрани — через `#Preview` у Xcode (`open Package.swift`).
 3. На телефоні: у теці хабу `make local` — збере хаб із робочої копії цього репозиторію.
 4. Готове — коміт і `git push`. Щотижневий `make weekly` у хабі забере версію з гілки `main`.
+
+## Що демонструє
+
+Це мінімальний приклад для перевірки механізмів хабу, а не корисний застосунок:
+
+- **Налаштування**: крок лічильника й тактильний відгук оголошені в `ModuleManifest.settings`, а екран для них малює хаб.
+- **Сховище**: значення лічильника лежить у `context.defaults` (власний `UserDefaults` модуля).
+- **Сповіщення**: кнопка «Нагадати через 10 секунд» працює через `context.notifier`; натискання на сповіщення відкриває модуль (`onNotificationTap`).
+- **Навігація**: екран «Як це працює» відкривається у стеку навігації хабу.
+- **Локалізація**: uk / ru / en у `Resources/*.lproj`.

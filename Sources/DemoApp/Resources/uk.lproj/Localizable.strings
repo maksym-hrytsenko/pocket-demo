@@ -1,5 +1,21 @@
 /* Демо: Ukrainian. Keys start with the module id; keep them identical in uk/ru/en. */
 "demo.name" = "Демо";
-"demo.summary" = "Новий застосунок Вулика";
-"demo.empty.title" = "Тут буде Демо";
-"demo.empty.message" = "Модуль підключено до Вулика. Почни з DemoAppRootView.swift.";
+"demo.summary" = "Приклад модуля: лічильник, налаштування, сповіщення";
+"demo.counter.step %lld" = "Крок: %lld (змінюється в налаштуваннях)";
+"demo.counter.footer" = "Значення зберігається у власному сховищі модуля й переживає перевстановлення хабу.";
+"demo.notification.button" = "Нагадати через 10 секунд";
+"demo.notification.scheduled" = "Заплановано. Можна згорнути Вулик.";
+"demo.notification.denied" = "Сповіщення заборонено в налаштуваннях iOS.";
+"demo.notification.footer" = "Натискання на сповіщення відкриє цей модуль.";
+"demo.notification.title" = "Демо";
+"demo.notification.body %lld" = "Лічильник зараз: %lld";
+"demo.notification.opened" = "Відкрито зі сповіщення";
+"demo.about.title" = "Як це працює";
+"demo.about.body" = "Цей застосунок живе в окремому репозиторії vulyk-demo. Хаб підключає його через контракт HubModule: назва, іконка, налаштування й цей екран оголошені в DemoAppModule.swift.";
+"demo.about.id" = "Ідентифікатор";
+"demo.about.defaults" = "Налаштування";
+"demo.about.storage" = "Тека для файлів";
+"demo.openSettings" = "Налаштування модуля";
+"demo.settings.step" = "Крок лічильника";
+"demo.settings.step.footer" = "На скільки змінюється значення за одне натискання.";
+"demo.settings.haptics" = "Тактильний відгук";

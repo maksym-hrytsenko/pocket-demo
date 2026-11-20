@@ -1,5 +1,21 @@
-/* Демо: English. Keys start with the module id; keep them identical in uk/ru/en. */
-"demo.name" = "Демо";
-"demo.summary" = "A new Vulyk app";
-"demo.empty.title" = "Демо goes here";
-"demo.empty.message" = "The module is connected to Vulyk. Start with DemoAppRootView.swift.";
+/* Demo: English. Keys start with the module id; keep them identical in uk/ru/en. */
+"demo.name" = "Demo";
+"demo.summary" = "Sample module: counter, settings, notifications";
+"demo.counter.step %lld" = "Step: %lld (change it in settings)";
+"demo.counter.footer" = "The value lives in the module's own storage and survives hub reinstalls.";
+"demo.notification.button" = "Remind me in 10 seconds";
+"demo.notification.scheduled" = "Scheduled. You can leave Vulyk now.";
+"demo.notification.denied" = "Notifications are turned off in iOS Settings.";
+"demo.notification.footer" = "Tapping the notification opens this module.";
+"demo.notification.title" = "Demo";
+"demo.notification.body %lld" = "The counter is at %lld";
+"demo.notification.opened" = "Opened from a notification";
+"demo.about.title" = "How it works";
+"demo.about.body" = "This app lives in its own repository, vulyk-demo. The hub plugs it in through the HubModule contract: the name, icon, settings and this screen are declared in DemoAppModule.swift.";
+"demo.about.id" = "Identifier";
+"demo.about.defaults" = "Settings";
+"demo.about.storage" = "Files folder";
+"demo.openSettings" = "Module settings";
+"demo.settings.step" = "Counter step";
+"demo.settings.step.footer" = "How much the value changes per tap.";
+"demo.settings.haptics" = "Haptic feedback";

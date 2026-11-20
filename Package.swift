@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "vulyk-demo",
     defaultLocalization: "uk",
-    platforms: [.iOS(.v17), .macOS(.v14)],
+    platforms: [.iOS(.v17)],
     products: [
         .library(name: "DemoApp", targets: ["DemoApp"]),
     ],

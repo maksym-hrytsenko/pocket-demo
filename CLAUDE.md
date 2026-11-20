@@ -10,4 +10,4 @@
 - Тема системна: використовуй семантичні кольори (`.primary`, `.secondary`, `Color(.systemBackground)`), не задавай `preferredColorScheme`.
 - Імена Swift-таргетів починай з `DemoApp`, щоб не конфліктувати з іншими модулями в хабі.
 - Новий системний дозвіл → додай його в `permissions` у `vulyk-module.json` (список значень — `ModulePermission` у vulyk-kit).
-- Перед комітом: `swift test`; якщо змінювався інтерфейс — `make local` у хабі й перевірка на телефоні.
+- Перед комітом: `make test` (тести на iOS Simulator); якщо змінювався інтерфейс — `make local` у хабі й перевірка на телефоні.
