@@ -1,22 +1,22 @@
 // swift-tools-version:6.0
 import PackageDescription
 
-// A Vulyk module. It is built only inside the Vulyk hub, which places this package
-// next to vulyk-kit (../vulyk-kit). For standalone work clone vulyk-kit next to this repo.
+// A Pocket module. It is built only inside the Pocket hub, which places this package
+// next to pocket-kit (../pocket-kit). For standalone work clone pocket-kit next to this repo.
 let package = Package(
-    name: "vulyk-demo",
+    name: "pocket-demo",
     defaultLocalization: "uk",
     platforms: [.iOS(.v17)],
     products: [
         .library(name: "DemoApp", targets: ["DemoApp"]),
     ],
     dependencies: [
-        .package(name: "vulyk-kit", path: "../vulyk-kit"),
+        .package(name: "pocket-kit", path: "../pocket-kit"),
     ],
     targets: [
         .target(
             name: "DemoApp",
-            dependencies: [.product(name: "VulykKit", package: "vulyk-kit")],
+            dependencies: [.product(name: "PocketKit", package: "pocket-kit")],
             resources: [.process("Resources")]
         ),
         .testTarget(name: "DemoAppTests", dependencies: ["DemoApp"]),

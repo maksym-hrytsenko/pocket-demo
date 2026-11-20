@@ -1,5 +1,5 @@
 import SwiftUI
-import VulykKit
+import PocketKit
 
 /// First screen of the demo. The hub already provides the NavigationStack,
 /// the title and the back/settings buttons.

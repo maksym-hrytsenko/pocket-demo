@@ -4,14 +4,14 @@
 "demo.counter.step %lld" = "Шаг: %lld (меняется в настройках)";
 "demo.counter.footer" = "Значение хранится в собственном хранилище модуля и переживает переустановку хаба.";
 "demo.notification.button" = "Напомнить через 10 секунд";
-"demo.notification.scheduled" = "Запланировано. Можно свернуть Вулик.";
+"demo.notification.scheduled" = "Запланировано. Можно свернуть Pocket.";
 "demo.notification.denied" = "Уведомления запрещены в настройках iOS.";
 "demo.notification.footer" = "Нажатие на уведомление откроет этот модуль.";
 "demo.notification.title" = "Демо";
 "demo.notification.body %lld" = "Счётчик сейчас: %lld";
 "demo.notification.opened" = "Открыто из уведомления";
 "demo.about.title" = "Как это работает";
-"demo.about.body" = "Это приложение живёт в отдельном репозитории vulyk-demo. Хаб подключает его через контракт HubModule: название, иконка, настройки и этот экран объявлены в DemoAppModule.swift.";
+"demo.about.body" = "Это приложение живёт в отдельном репозитории pocket-demo. Хаб подключает его через контракт HubModule: название, иконка, настройки и этот экран объявлены в DemoAppModule.swift.";
 "demo.about.id" = "Идентификатор";
 "demo.about.defaults" = "Настройки";
 "demo.about.storage" = "Папка для файлов";
