@@ -1,0 +1,5 @@
+/* Демо: English. Keys start with the module id; keep them identical in uk/ru/en. */
+"demo.name" = "Демо";
+"demo.summary" = "A new Vulyk app";
+"demo.empty.title" = "Демо goes here";
+"demo.empty.message" = "The module is connected to Vulyk. Start with DemoAppRootView.swift.";

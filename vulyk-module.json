@@ -1,0 +1,7 @@
+{
+  "id": "demo",
+  "contract": 1,
+  "product": "DemoApp",
+  "entry": "DemoAppModule",
+  "permissions": []
+}

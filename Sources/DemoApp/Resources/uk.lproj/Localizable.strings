@@ -1,0 +1,5 @@
+/* Демо: Ukrainian. Keys start with the module id; keep them identical in uk/ru/en. */
+"demo.name" = "Демо";
+"demo.summary" = "Новий застосунок Вулика";
+"demo.empty.title" = "Тут буде Демо";
+"demo.empty.message" = "Модуль підключено до Вулика. Почни з DemoAppRootView.swift.";
