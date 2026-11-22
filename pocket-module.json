@@ -3,5 +3,11 @@
   "contract": 1,
   "product": "DemoApp",
   "entry": "DemoAppModule",
-  "permissions": ["notifications"]
+  "permissions": [
+    "notifications"
+  ],
+  "icon": {
+    "symbol": "plus.forwardslash.minus",
+    "color": "#30B0C7"
+  }
 }
