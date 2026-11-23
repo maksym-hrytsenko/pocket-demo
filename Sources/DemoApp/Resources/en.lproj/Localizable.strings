@@ -7,7 +7,7 @@
 "demo.notification.scheduled" = "Scheduled. You can leave Pocket now.";
 "demo.notification.denied" = "Notifications are turned off in iOS Settings.";
 "demo.notification.footer" = "Tapping the notification opens this module.";
-"demo.notification.title" = "Demo";
+"demo.notification.title" = "Reminder";
 "demo.notification.body %lld" = "The counter is at %lld";
 "demo.notification.opened" = "Opened from a notification";
 "demo.about.title" = "How it works";

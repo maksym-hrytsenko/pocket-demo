@@ -7,7 +7,7 @@
 "demo.notification.scheduled" = "Заплановано. Можна згорнути Pocket.";
 "demo.notification.denied" = "Сповіщення заборонено в налаштуваннях iOS.";
 "demo.notification.footer" = "Натискання на сповіщення відкриє цей модуль.";
-"demo.notification.title" = "Демо";
+"demo.notification.title" = "Нагадування";
 "demo.notification.body %lld" = "Лічильник зараз: %lld";
 "demo.notification.opened" = "Відкрито зі сповіщення";
 "demo.about.title" = "Як це працює";

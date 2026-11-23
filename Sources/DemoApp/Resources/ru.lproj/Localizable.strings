@@ -7,7 +7,7 @@
 "demo.notification.scheduled" = "Запланировано. Можно свернуть Pocket.";
 "demo.notification.denied" = "Уведомления запрещены в настройках iOS.";
 "demo.notification.footer" = "Нажатие на уведомление откроет этот модуль.";
-"demo.notification.title" = "Демо";
+"demo.notification.title" = "Напоминание";
 "demo.notification.body %lld" = "Счётчик сейчас: %lld";
 "demo.notification.opened" = "Открыто из уведомления";
 "demo.about.title" = "Как это работает";

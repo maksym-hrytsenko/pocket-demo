@@ -11,6 +11,12 @@ struct DemoAppRootView: View {
     @AppStorage private var haptics: Bool
     @State private var notificationState: NotificationState = .idle
     @State private var openedFromNotification = false
+    @State private var isAboutShown = false
+
+    /// Deep-link routes of the demo (`pockethub://demo/<route>`).
+    enum Route {
+        static let about = "about"
+    }
 
     private enum NotificationState: Equatable {
         case idle, scheduled, denied
@@ -82,8 +88,13 @@ struct DemoAppRootView: View {
                 }
             }
         }
+        .navigationDestination(isPresented: $isAboutShown) {
+            DemoAboutView(context: context)
+        }
         .onAppear {
             context.onNotificationTap { _ in openedFromNotification = true }
+            // The hub opens the module first, then hands over the notification's route.
+            context.onOpenRoute { route in isAboutShown = route == Route.about }
         }
     }
 
@@ -111,6 +122,7 @@ struct DemoAppRootView: View {
             title: String(localized: "demo.notification.title", bundle: .module),
             body: String(localized: "demo.notification.body \(count)", bundle: .module),
             trigger: .after(10),
+            route: Route.about,
             userInfo: ["source": "demo-button"]
         )
         notificationState = .scheduled
